@@ -2,13 +2,13 @@
 |----|----|----|----|----|
 | ~`2018/04/22`~ | ~15~ | ~`M1881`~ | ~`7.1.1`~ | ~`LA.UM.6.1.r1-11800-sdm660.0`~ |
 | ~`2018/04/22`~ | ~M15~ | ~`M1871`~ | ~`7.1.2`~ | ~`LA.UM.5.6.r1-06900-89xx.0`~ |
-| `2018/08/08` | 16th | `M1882` | `8.1.0` | `LA.UM.6.3.r4-04300-sdm845.0` |
-| `2018/08/08` | 16th Plus | `M1892` | `8.1.0` | `LA.UM.6.3.r4-04300-sdm845.0` |
-| `2018/09/19` | 16 X | `M1872` | `8.1.0` | `LA.UM.6.8.r1-06300-SDM710.0` |
-| `2018/09/19` | X8 | `M1852` | `8.1.0` | `LA.UM.6.8.r1-06300-SDM710.0` |
-| `2018/10/25` | Note8 | `M1822` | `8.1.0` | `LA.UM.6.6.2.r1-04800-89xx.0` |
-| `2019/03/06` | Note9 | `M1923` | `9.0.0` | `LA.UM.7.9.r1-05000-sm6150.0` |
-| `2019/04/23` | 16s | `M1971`  | `9.0.0` | `LA.UM.7.1.r1-12100-sm8150.0` |
-| `2019/05/30` | 16Xs | `M1926`  | `9.0.0` | `LA.UM.7.9.r1-05500-sm6150.0`
-| `2019/08/28` | 16s Pro | `M1973` | `9.0.0` | `LA.UM.7.1.r1-15000-sm8150.0` |
-| `2019/10/23` | 16T | `M1928`  | `9.0.0` | `LA.UM.7.1.r1-15000-sm8150.0` |
+| `2018/08/08` | 16th | [`M1882`](https://github.com/xingrz/android_device_meizu_m1882) | `8.1.0` | `LA.UM.6.3.r4-04300-sdm845.0` |
+| `2018/08/08` | 16th Plus | [`M1892`](https://github.com/xingrz/android_device_meizu_m1892) | `8.1.0` | `LA.UM.6.3.r4-04300-sdm845.0` |
+| `2018/09/19` | 16 X | [`M1872`](https://github.com/xingrz/android_device_meizu_m1872) | `8.1.0` | `LA.UM.6.8.r1-06300-SDM710.0` |
+| `2018/09/19` | X8 | [`M1852`](https://github.com/xingrz/android_device_meizu_m1852) | `8.1.0` | `LA.UM.6.8.r1-06300-SDM710.0` |
+| `2018/10/25` | Note8 | [`M1822`](https://github.com/xingrz/android_device_meizu_m1822) | `8.1.0` | `LA.UM.6.6.2.r1-04800-89xx.0` |
+| `2019/03/06` | Note9 | [`M1923`](https://github.com/xingrz/android_device_meizu_m1923) | `9.0.0` | `LA.UM.7.9.r1-05000-sm6150.0` |
+| `2019/04/23` | 16s | [`M1971`](https://github.com/xingrz/android_device_meizu_m1971)  | `9.0.0` | `LA.UM.7.1.r1-12100-sm8150.0` |
+| `2019/05/30` | 16Xs | [`M1926`](https://github.com/xingrz/android_device_meizu_m1926)  | `9.0.0` | `LA.UM.7.9.r1-05500-sm6150.0`
+| `2019/08/28` | 16s Pro | [`M1973`](https://github.com/xingrz/android_device_meizu_m1973) | `9.0.0` | `LA.UM.7.1.r1-15000-sm8150.0` |
+| `2019/10/23` | 16T | [`M1928`](https://github.com/xingrz/android_device_meizu_m1928)  | `9.0.0` | `LA.UM.7.1.r1-15000-sm8150.0` |
