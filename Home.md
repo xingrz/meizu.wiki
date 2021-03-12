@@ -14,3 +14,5 @@
 | `2019/10/23` | 16T | [`M1928`](https://github.com/xingrz/android_device_meizu_m1928)  | `9.0.0` | `LA.UM.7.1.r1-15000-sm8150.0` |
 | `2020/05/08` | 17 | [`M2081`](https://github.com/xingrz/android_device_meizu_m2081) | `10.0.0` | `LA.UM.8.12.r1-09600-sm8250.0` |
 | `2020/05/08` | 17 Pro | [`M2091`](https://github.com/xingrz/android_device_meizu_m2091) | `10.0.0` | `LA.UM.8.12.r1-09600-sm8250.0` |
+| `2021/03/03` | 18 | | `11.0.0` | |
+| `2021/03/03` | 18 Pro | | `11.0.0` | |
